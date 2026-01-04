@@ -1,6 +1,6 @@
 import { Tabs, useRouter } from "expo-router";
-import { Appbar } from "react-native-paper";
 import { Image, StyleSheet, View } from "react-native";
+import { Appbar } from "react-native-paper";
 
 export default function TabLayout() {
   const router = useRouter();
